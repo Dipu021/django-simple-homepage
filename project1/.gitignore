@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*~
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Django
+*.sqlite3
+db.sqlite3
+/staticfiles/
+media/
+
+# IDE / editor
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
